@@ -1,0 +1,1791 @@
+{
+  "generated_utc": "2026-12-01 21:18 UTC",
+  "drug_profiles": {
+    "EFGARTIGIMOD": {
+      "total": 561,
+      "serious": 517,
+      "death": 35,
+      "hospitalization": 241,
+      "life_threatening": 54,
+      "disability": 18,
+      "male": 77,
+      "female": 154,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 121
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 72
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 68
+        },
+        {
+          "term": "FATIGUE",
+          "count": 58
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 53
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 44
+        },
+        {
+          "term": "MUSCULAR WEAKNESS",
+          "count": 34
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 33
+        },
+        {
+          "term": "HEADACHE",
+          "count": 28
+        },
+        {
+          "term": "SYMPTOM RECURRENCE",
+          "count": 27
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 25
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 24
+        },
+        {
+          "term": "MALAISE",
+          "count": 24
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 24
+        },
+        {
+          "term": "PYREXIA",
+          "count": 23
+        },
+        {
+          "term": "THERAPY NON-RESPONDER",
+          "count": 21
+        },
+        {
+          "term": "DIPLOPIA",
+          "count": 20
+        },
+        {
+          "term": "CONDITION AGGRAVATED",
+          "count": 18
+        },
+        {
+          "term": "THERAPEUTIC PRODUCT EFFECT INCOMPLETE",
+          "count": 18
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE DECREASED",
+          "count": 18
+        },
+        {
+          "term": "EYELID PTOSIS",
+          "count": 16
+        },
+        {
+          "term": "DYSPHAGIA",
+          "count": 15
+        },
+        {
+          "term": "NAUSEA",
+          "count": 15
+        },
+        {
+          "term": "PROCEDURAL HEADACHE",
+          "count": 15
+        },
+        {
+          "term": "ARTHRALGIA",
+          "count": 14
+        },
+        {
+          "term": "INFECTION",
+          "count": 14
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE SHORTENED",
+          "count": 14
+        },
+        {
+          "term": "CHEST DISCOMFORT",
+          "count": 13
+        },
+        {
+          "term": "COVID-19",
+          "count": 13
+        },
+        {
+          "term": "CYTOKINE RELEASE SYNDROME",
+          "count": 13
+        },
+        {
+          "term": "DEATH",
+          "count": 13
+        },
+        {
+          "term": "DIZZINESS",
+          "count": 13
+        },
+        {
+          "term": "FALL",
+          "count": 13
+        },
+        {
+          "term": "INJECTION SITE PAIN",
+          "count": 13
+        },
+        {
+          "term": "PAIN",
+          "count": 13
+        }
+      ],
+      "drug": "EFGARTIGIMOD",
+      "drug_class": "FcRn"
+    },
+    "ROZANOLIXIZUMAB": {
+      "total": 962,
+      "serious": 743,
+      "death": 14,
+      "hospitalization": 368,
+      "life_threatening": 18,
+      "disability": 5,
+      "male": 264,
+      "female": 402,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 346
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 169
+        },
+        {
+          "term": "HEADACHE",
+          "count": 155
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 119
+        },
+        {
+          "term": "FATIGUE",
+          "count": 103
+        },
+        {
+          "term": "NAUSEA",
+          "count": 89
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 83
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 77
+        },
+        {
+          "term": "HOSPITALISATION",
+          "count": 64
+        },
+        {
+          "term": "PYREXIA",
+          "count": 59
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE SHORTENED",
+          "count": 56
+        },
+        {
+          "term": "VOMITING",
+          "count": 54
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 52
+        },
+        {
+          "term": "MALAISE",
+          "count": 50
+        },
+        {
+          "term": "DIZZINESS",
+          "count": 46
+        },
+        {
+          "term": "DYSPHAGIA",
+          "count": 46
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 46
+        },
+        {
+          "term": "THERAPY INTERRUPTED",
+          "count": 44
+        },
+        {
+          "term": "FALL",
+          "count": 42
+        },
+        {
+          "term": "ARTHRALGIA",
+          "count": 38
+        },
+        {
+          "term": "PRODUCT DOSE OMISSION ISSUE",
+          "count": 38
+        },
+        {
+          "term": "INAPPROPRIATE SCHEDULE OF PRODUCT ADMINISTRATION",
+          "count": 36
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE DECREASED",
+          "count": 33
+        },
+        {
+          "term": "DIPLOPIA",
+          "count": 32
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 32
+        },
+        {
+          "term": "MUSCULAR WEAKNESS",
+          "count": 30
+        },
+        {
+          "term": "ILLNESS",
+          "count": 29
+        },
+        {
+          "term": "THERAPEUTIC PRODUCT EFFECT INCOMPLETE",
+          "count": 29
+        },
+        {
+          "term": "FEELING ABNORMAL",
+          "count": 27
+        },
+        {
+          "term": "PAIN",
+          "count": 27
+        },
+        {
+          "term": "INFECTION",
+          "count": 26
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 26
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "count": 25
+        },
+        {
+          "term": "COUGH",
+          "count": 24
+        },
+        {
+          "term": "EYELID PTOSIS",
+          "count": 24
+        }
+      ],
+      "drug": "ROZANOLIXIZUMAB",
+      "drug_class": "FcRn"
+    },
+    "NIPOCALIMAB": {
+      "total": 156,
+      "serious": 77,
+      "death": 3,
+      "hospitalization": 39,
+      "life_threatening": 3,
+      "disability": 0,
+      "male": 35,
+      "female": 82,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 23
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 14
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 12
+        },
+        {
+          "term": "HEADACHE",
+          "count": 11
+        },
+        {
+          "term": "OEDEMA PERIPHERAL",
+          "count": 11
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE DECREASED",
+          "count": 10
+        },
+        {
+          "term": "INFUSION RELATED REACTION",
+          "count": 8
+        },
+        {
+          "term": "FATIGUE",
+          "count": 7
+        },
+        {
+          "term": "PRODUCT DOSE OMISSION ISSUE",
+          "count": 7
+        },
+        {
+          "term": "INFECTION",
+          "count": 6
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 6
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 6
+        },
+        {
+          "term": "HERPES ZOSTER",
+          "count": 5
+        },
+        {
+          "term": "NAUSEA",
+          "count": 5
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 5
+        },
+        {
+          "term": "DIPLOPIA",
+          "count": 4
+        },
+        {
+          "term": "DYSPHAGIA",
+          "count": 4
+        },
+        {
+          "term": "FALL",
+          "count": 4
+        },
+        {
+          "term": "MUSCLE SPASMS",
+          "count": 4
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "count": 4
+        },
+        {
+          "term": "OEDEMA",
+          "count": 4
+        },
+        {
+          "term": "PRURITUS",
+          "count": 4
+        },
+        {
+          "term": "RASH",
+          "count": 4
+        },
+        {
+          "term": "VOMITING",
+          "count": 4
+        },
+        {
+          "term": "ABDOMINAL DISCOMFORT",
+          "count": 3
+        },
+        {
+          "term": "ADVERSE EVENT",
+          "count": 3
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 3
+        },
+        {
+          "term": "BLOOD IMMUNOGLOBULIN G DECREASED",
+          "count": 3
+        },
+        {
+          "term": "BLOOD PRESSURE INCREASED",
+          "count": 3
+        },
+        {
+          "term": "CHEST PAIN",
+          "count": 3
+        },
+        {
+          "term": "DYSARTHRIA",
+          "count": 3
+        },
+        {
+          "term": "EXPOSURE DURING PREGNANCY",
+          "count": 3
+        },
+        {
+          "term": "HYPOGAMMAGLOBULINAEMIA",
+          "count": 3
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 3
+        },
+        {
+          "term": "PAIN",
+          "count": 3
+        }
+      ],
+      "drug": "NIPOCALIMAB",
+      "drug_class": "FcRn"
+    },
+    "ZILUCOPLAN": {
+      "total": 396,
+      "serious": 380,
+      "death": 20,
+      "hospitalization": 178,
+      "life_threatening": 34,
+      "disability": 19,
+      "male": 109,
+      "female": 141,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 193
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 103
+        },
+        {
+          "term": "INJECTION SITE PAIN",
+          "count": 58
+        },
+        {
+          "term": "PRODUCT DOSE OMISSION ISSUE",
+          "count": 58
+        },
+        {
+          "term": "FATIGUE",
+          "count": 39
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 34
+        },
+        {
+          "term": "HOSPITALISATION",
+          "count": 34
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 32
+        },
+        {
+          "term": "THERAPY INTERRUPTED",
+          "count": 25
+        },
+        {
+          "term": "WEIGHT INCREASED",
+          "count": 24
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 21
+        },
+        {
+          "term": "HEADACHE",
+          "count": 21
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 21
+        },
+        {
+          "term": "INJECTION SITE BRUISING",
+          "count": 19
+        },
+        {
+          "term": "NAUSEA",
+          "count": 19
+        },
+        {
+          "term": "WEIGHT DECREASED",
+          "count": 19
+        },
+        {
+          "term": "MALAISE",
+          "count": 18
+        },
+        {
+          "term": "INFECTION",
+          "count": 17
+        },
+        {
+          "term": "INSURANCE ISSUE",
+          "count": 17
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 17
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 16
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE DECREASED",
+          "count": 16
+        },
+        {
+          "term": "COVID-19",
+          "count": 15
+        },
+        {
+          "term": "MUSCULAR WEAKNESS",
+          "count": 15
+        },
+        {
+          "term": "COUGH",
+          "count": 14
+        },
+        {
+          "term": "CYTOKINE RELEASE SYNDROME",
+          "count": 14
+        },
+        {
+          "term": "INJECTION SITE PRURITUS",
+          "count": 14
+        },
+        {
+          "term": "SYRINGE ISSUE",
+          "count": 14
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 14
+        },
+        {
+          "term": "BACK PAIN",
+          "count": 13
+        },
+        {
+          "term": "DIZZINESS",
+          "count": 13
+        },
+        {
+          "term": "ILLNESS",
+          "count": 13
+        },
+        {
+          "term": "INJECTION SITE SWELLING",
+          "count": 13
+        },
+        {
+          "term": "PAIN IN EXTREMITY",
+          "count": 13
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "count": 12
+        }
+      ],
+      "drug": "ZILUCOPLAN",
+      "drug_class": "C5"
+    },
+    "RAVULIZUMAB": {
+      "total": 5413,
+      "serious": 3102,
+      "death": 333,
+      "hospitalization": 1071,
+      "life_threatening": 52,
+      "disability": 12,
+      "male": 2613,
+      "female": 2262,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "FATIGUE",
+          "count": 839
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 565
+        },
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 480
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 464
+        },
+        {
+          "term": "MUSCULAR WEAKNESS",
+          "count": 385
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 307
+        },
+        {
+          "term": "DIPLOPIA",
+          "count": 283
+        },
+        {
+          "term": "HEADACHE",
+          "count": 269
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE SHORTENED",
+          "count": 243
+        },
+        {
+          "term": "DEATH",
+          "count": 225
+        },
+        {
+          "term": "EYELID PTOSIS",
+          "count": 221
+        },
+        {
+          "term": "FEELING ABNORMAL",
+          "count": 203
+        },
+        {
+          "term": "DYSPHAGIA",
+          "count": 199
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 195
+        },
+        {
+          "term": "PAIN",
+          "count": 192
+        },
+        {
+          "term": "MALAISE",
+          "count": 187
+        },
+        {
+          "term": "FALL",
+          "count": 183
+        },
+        {
+          "term": "GAIT DISTURBANCE",
+          "count": 183
+        },
+        {
+          "term": "BACK PAIN",
+          "count": 164
+        },
+        {
+          "term": "SYMPTOM RECURRENCE",
+          "count": 163
+        },
+        {
+          "term": "ARTHRALGIA",
+          "count": 155
+        },
+        {
+          "term": "DIZZINESS",
+          "count": 141
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 133
+        },
+        {
+          "term": "ILLNESS",
+          "count": 131
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 129
+        },
+        {
+          "term": "PAIN IN EXTREMITY",
+          "count": 123
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 120
+        },
+        {
+          "term": "NAUSEA",
+          "count": 115
+        },
+        {
+          "term": "WEIGHT DECREASED",
+          "count": 110
+        },
+        {
+          "term": "VISUAL IMPAIRMENT",
+          "count": 107
+        },
+        {
+          "term": "MUSCLE SPASMS",
+          "count": 105
+        },
+        {
+          "term": "BALANCE DISORDER",
+          "count": 104
+        },
+        {
+          "term": "MYALGIA",
+          "count": 91
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "count": 91
+        },
+        {
+          "term": "COVID-19",
+          "count": 89
+        }
+      ],
+      "drug": "RAVULIZUMAB",
+      "drug_class": "C5"
+    },
+    "ECULIZUMAB": {
+      "total": 6293,
+      "serious": 2825,
+      "death": 306,
+      "hospitalization": 1313,
+      "life_threatening": 78,
+      "disability": 13,
+      "male": 2661,
+      "female": 3079,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "FATIGUE",
+          "count": 720
+        },
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 534
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 458
+        },
+        {
+          "term": "HEADACHE",
+          "count": 449
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 441
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 356
+        },
+        {
+          "term": "MUSCULAR WEAKNESS",
+          "count": 347
+        },
+        {
+          "term": "NAUSEA",
+          "count": 238
+        },
+        {
+          "term": "PAIN",
+          "count": 215
+        },
+        {
+          "term": "ARTHRALGIA",
+          "count": 213
+        },
+        {
+          "term": "DIPLOPIA",
+          "count": 209
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 204
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 204
+        },
+        {
+          "term": "EYELID PTOSIS",
+          "count": 200
+        },
+        {
+          "term": "MALAISE",
+          "count": 199
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 193
+        },
+        {
+          "term": "BACK PAIN",
+          "count": 188
+        },
+        {
+          "term": "DYSPHAGIA",
+          "count": 187
+        },
+        {
+          "term": "DEATH",
+          "count": 175
+        },
+        {
+          "term": "FALL",
+          "count": 170
+        },
+        {
+          "term": "MYALGIA",
+          "count": 165
+        },
+        {
+          "term": "GAIT DISTURBANCE",
+          "count": 143
+        },
+        {
+          "term": "CONDITION AGGRAVATED",
+          "count": 140
+        },
+        {
+          "term": "DIZZINESS",
+          "count": 139
+        },
+        {
+          "term": "PYREXIA",
+          "count": 136
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 134
+        },
+        {
+          "term": "PAIN IN EXTREMITY",
+          "count": 121
+        },
+        {
+          "term": "FEELING ABNORMAL",
+          "count": 119
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 119
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "count": 117
+        },
+        {
+          "term": "HOSPITALISATION",
+          "count": 104
+        },
+        {
+          "term": "BLOOD PRESSURE INCREASED",
+          "count": 95
+        },
+        {
+          "term": "RASH",
+          "count": 93
+        },
+        {
+          "term": "SYMPTOM RECURRENCE",
+          "count": 93
+        },
+        {
+          "term": "COUGH",
+          "count": 92
+        }
+      ],
+      "drug": "ECULIZUMAB",
+      "drug_class": "C5"
+    }
+  },
+  "class_profiles": {
+    "FcRn": {
+      "total": 1661,
+      "serious": 1320,
+      "death": 52,
+      "hospitalization": 639,
+      "life_threatening": 75,
+      "disability": 23,
+      "male": 374,
+      "female": 628,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 479
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 234
+        },
+        {
+          "term": "HEADACHE",
+          "count": 193
+        },
+        {
+          "term": "FATIGUE",
+          "count": 166
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 141
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 131
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 126
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 119
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 117
+        },
+        {
+          "term": "NAUSEA",
+          "count": 109
+        },
+        {
+          "term": "PYREXIA",
+          "count": 81
+        },
+        {
+          "term": "MALAISE",
+          "count": 75
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE SHORTENED",
+          "count": 72
+        },
+        {
+          "term": "HOSPITALISATION",
+          "count": 71
+        },
+        {
+          "term": "DYSPHAGIA",
+          "count": 65
+        },
+        {
+          "term": "MUSCULAR WEAKNESS",
+          "count": 65
+        },
+        {
+          "term": "VOMITING",
+          "count": 65
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 62
+        },
+        {
+          "term": "DIZZINESS",
+          "count": 60
+        },
+        {
+          "term": "FALL",
+          "count": 58
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE DECREASED",
+          "count": 57
+        },
+        {
+          "term": "DIPLOPIA",
+          "count": 56
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 56
+        },
+        {
+          "term": "ARTHRALGIA",
+          "count": 54
+        },
+        {
+          "term": "PRODUCT DOSE OMISSION ISSUE",
+          "count": 52
+        },
+        {
+          "term": "THERAPY INTERRUPTED",
+          "count": 52
+        },
+        {
+          "term": "THERAPEUTIC PRODUCT EFFECT INCOMPLETE",
+          "count": 49
+        },
+        {
+          "term": "INFECTION",
+          "count": 46
+        },
+        {
+          "term": "INAPPROPRIATE SCHEDULE OF PRODUCT ADMINISTRATION",
+          "count": 45
+        },
+        {
+          "term": "PAIN",
+          "count": 43
+        },
+        {
+          "term": "EYELID PTOSIS",
+          "count": 42
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "count": 37
+        },
+        {
+          "term": "COUGH",
+          "count": 35
+        },
+        {
+          "term": "FEELING ABNORMAL",
+          "count": 35
+        },
+        {
+          "term": "ILLNESS",
+          "count": 35
+        }
+      ]
+    },
+    "C5": {
+      "total": 11722,
+      "serious": 6079,
+      "death": 632,
+      "hospitalization": 2480,
+      "life_threatening": 157,
+      "disability": 43,
+      "male": 5214,
+      "female": 5346,
+      "sex_unknown": 0,
+      "top_pts": [
+        {
+          "term": "FATIGUE",
+          "count": 1536
+        },
+        {
+          "term": "MYASTHENIA GRAVIS",
+          "count": 1128
+        },
+        {
+          "term": "ASTHENIA",
+          "count": 1000
+        },
+        {
+          "term": "DRUG INEFFECTIVE",
+          "count": 940
+        },
+        {
+          "term": "HEADACHE",
+          "count": 720
+        },
+        {
+          "term": "MUSCULAR WEAKNESS",
+          "count": 714
+        },
+        {
+          "term": "DYSPNOEA",
+          "count": 657
+        },
+        {
+          "term": "DIPLOPIA",
+          "count": 472
+        },
+        {
+          "term": "DIARRHOEA",
+          "count": 408
+        },
+        {
+          "term": "EYELID PTOSIS",
+          "count": 406
+        },
+        {
+          "term": "PAIN",
+          "count": 404
+        },
+        {
+          "term": "DEATH",
+          "count": 396
+        },
+        {
+          "term": "MALAISE",
+          "count": 388
+        },
+        {
+          "term": "DYSPHAGIA",
+          "count": 386
+        },
+        {
+          "term": "NAUSEA",
+          "count": 363
+        },
+        {
+          "term": "ARTHRALGIA",
+          "count": 359
+        },
+        {
+          "term": "BACK PAIN",
+          "count": 352
+        },
+        {
+          "term": "FALL",
+          "count": 349
+        },
+        {
+          "term": "MYASTHENIA GRAVIS CRISIS",
+          "count": 329
+        },
+        {
+          "term": "GAIT DISTURBANCE",
+          "count": 320
+        },
+        {
+          "term": "FEELING ABNORMAL",
+          "count": 312
+        },
+        {
+          "term": "THERAPEUTIC RESPONSE SHORTENED",
+          "count": 295
+        },
+        {
+          "term": "DIZZINESS",
+          "count": 278
+        },
+        {
+          "term": "OFF LABEL USE",
+          "count": 271
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "count": 265
+        },
+        {
+          "term": "MYALGIA",
+          "count": 254
+        },
+        {
+          "term": "PNEUMONIA",
+          "count": 252
+        },
+        {
+          "term": "PAIN IN EXTREMITY",
+          "count": 248
+        },
+        {
+          "term": "SYMPTOM RECURRENCE",
+          "count": 242
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "count": 210
+        },
+        {
+          "term": "PYREXIA",
+          "count": 205
+        },
+        {
+          "term": "ILLNESS",
+          "count": 199
+        },
+        {
+          "term": "PRODUCT DOSE OMISSION ISSUE",
+          "count": 193
+        },
+        {
+          "term": "COUGH",
+          "count": 188
+        },
+        {
+          "term": "CONDITION AGGRAVATED",
+          "count": 183
+        }
+      ]
+    }
+  },
+  "ror_signals": [
+    {
+      "category": "Outcome",
+      "term": "Serious Report (Any)",
+      "fcrn_count": 1320,
+      "fcrn_pct": 79.47,
+      "c5_count": 6079,
+      "c5_pct": 51.86,
+      "ror": 3.593,
+      "ror_ci_low": 3.173,
+      "ror_ci_high": 4.07,
+      "prr": 1.532,
+      "chi2": 447.533,
+      "p_value": 2.482900273626869e-99
+    },
+    {
+      "category": "Outcome",
+      "term": "Hospitalization",
+      "fcrn_count": 639,
+      "fcrn_pct": 38.47,
+      "c5_count": 2480,
+      "c5_pct": 21.16,
+      "ror": 2.33,
+      "ror_ci_low": 2.091,
+      "ror_ci_high": 2.597,
+      "prr": 1.818,
+      "chi2": 243.031,
+      "p_value": 8.586274421507048e-55
+    },
+    {
+      "category": "Outcome",
+      "term": "Death",
+      "fcrn_count": 52,
+      "fcrn_pct": 3.13,
+      "c5_count": 632,
+      "c5_pct": 5.39,
+      "ror": 0.567,
+      "ror_ci_low": 0.425,
+      "ror_ci_high": 0.756,
+      "prr": 0.581,
+      "chi2": 14.872,
+      "p_value": 0.0001150615805573864
+    },
+    {
+      "category": "Outcome",
+      "term": "Life-Threatening Event",
+      "fcrn_count": 75,
+      "fcrn_pct": 4.52,
+      "c5_count": 157,
+      "c5_pct": 1.34,
+      "ror": 3.483,
+      "ror_ci_low": 2.632,
+      "ror_ci_high": 4.609,
+      "prr": 3.371,
+      "chi2": 84.292,
+      "p_value": 4.2685147310925896e-20
+    },
+    {
+      "category": "Outcome",
+      "term": "Disability",
+      "fcrn_count": 23,
+      "fcrn_pct": 1.38,
+      "c5_count": 43,
+      "c5_pct": 0.37,
+      "ror": 3.814,
+      "ror_ci_low": 2.293,
+      "ror_ci_high": 6.344,
+      "prr": 3.775,
+      "chi2": 28.677,
+      "p_value": 8.552186937832702e-08
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "MYASTHENIA GRAVIS",
+      "fcrn_count": 479,
+      "fcrn_pct": 28.84,
+      "c5_count": 1128,
+      "c5_pct": 9.62,
+      "ror": 3.806,
+      "ror_ci_low": 3.367,
+      "ror_ci_high": 4.303,
+      "prr": 2.997,
+      "chi2": 506.573,
+      "p_value": 3.5298880124913355e-112
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "HEADACHE",
+      "fcrn_count": 193,
+      "fcrn_pct": 11.62,
+      "c5_count": 720,
+      "c5_pct": 6.14,
+      "ror": 2.009,
+      "ror_ci_low": 1.698,
+      "ror_ci_high": 2.376,
+      "prr": 1.892,
+      "chi2": 67.801,
+      "p_value": 1.8081558040845796e-16
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "PNEUMONIA",
+      "fcrn_count": 62,
+      "fcrn_pct": 3.73,
+      "c5_count": 252,
+      "c5_pct": 2.15,
+      "ror": 1.765,
+      "ror_ci_low": 1.33,
+      "ror_ci_high": 2.342,
+      "prr": 1.736,
+      "chi2": 15.226,
+      "p_value": 9.538049982838892e-05
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "SEPSIS",
+      "fcrn_count": 14,
+      "fcrn_pct": 0.84,
+      "c5_count": 110,
+      "c5_pct": 0.94,
+      "ror": 0.897,
+      "ror_ci_low": 0.513,
+      "ror_ci_high": 1.569,
+      "prr": 0.898,
+      "chi2": 0.059,
+      "p_value": 0.8075938223739204
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "URINARY TRACT INFECTION",
+      "fcrn_count": 56,
+      "fcrn_pct": 3.37,
+      "c5_count": 265,
+      "c5_pct": 2.26,
+      "ror": 1.508,
+      "ror_ci_low": 1.125,
+      "ror_ci_high": 2.022,
+      "prr": 1.491,
+      "chi2": 7.2,
+      "p_value": 0.007289284464659058
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "NASOPHARYNGITIS",
+      "fcrn_count": 37,
+      "fcrn_pct": 2.23,
+      "c5_count": 210,
+      "c5_pct": 1.79,
+      "ror": 1.249,
+      "ror_ci_low": 0.877,
+      "ror_ci_high": 1.778,
+      "prr": 1.243,
+      "chi2": 1.296,
+      "p_value": 0.25496191978662586
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "UPPER RESPIRATORY TRACT INFECTION",
+      "fcrn_count": 10,
+      "fcrn_pct": 0.6,
+      "c5_count": 66,
+      "c5_pct": 0.56,
+      "ror": 1.07,
+      "ror_ci_low": 0.549,
+      "ror_ci_high": 2.084,
+      "prr": 1.069,
+      "chi2": 0.001,
+      "p_value": 0.981228827811358
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "COVID-19",
+      "fcrn_count": 34,
+      "fcrn_pct": 2.05,
+      "c5_count": 182,
+      "c5_pct": 1.55,
+      "ror": 1.325,
+      "ror_ci_low": 0.915,
+      "ror_ci_high": 1.918,
+      "prr": 1.318,
+      "chi2": 1.938,
+      "p_value": 0.16385548152928148
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "DIARRHOEA",
+      "fcrn_count": 141,
+      "fcrn_pct": 8.49,
+      "c5_count": 408,
+      "c5_pct": 3.48,
+      "ror": 2.572,
+      "ror_ci_low": 2.109,
+      "ror_ci_high": 3.138,
+      "prr": 2.439,
+      "chi2": 91.491,
+      "p_value": 1.1211141696227555e-21
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "NAUSEA",
+      "fcrn_count": 109,
+      "fcrn_pct": 6.56,
+      "c5_count": 363,
+      "c5_pct": 3.1,
+      "ror": 2.198,
+      "ror_ci_low": 1.763,
+      "ror_ci_high": 2.74,
+      "prr": 2.119,
+      "chi2": 50.34,
+      "p_value": 1.2926794349877151e-12
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "FATIGUE",
+      "fcrn_count": 166,
+      "fcrn_pct": 9.99,
+      "c5_count": 1536,
+      "c5_pct": 13.1,
+      "ror": 0.736,
+      "ror_ci_low": 0.622,
+      "ror_ci_high": 0.872,
+      "prr": 0.763,
+      "chi2": 12.395,
+      "p_value": 0.00043054620822386585
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "ASTHENIA",
+      "fcrn_count": 119,
+      "fcrn_pct": 7.16,
+      "c5_count": 1000,
+      "c5_pct": 8.53,
+      "ror": 0.827,
+      "ror_ci_low": 0.679,
+      "ror_ci_high": 1.008,
+      "prr": 0.84,
+      "chi2": 3.37,
+      "p_value": 0.06639433950522028
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "DYSPNOEA",
+      "fcrn_count": 131,
+      "fcrn_pct": 7.89,
+      "c5_count": 657,
+      "c5_pct": 5.6,
+      "ror": 1.442,
+      "ror_ci_low": 1.187,
+      "ror_ci_high": 1.753,
+      "prr": 1.407,
+      "chi2": 13.263,
+      "p_value": 0.00027070760340695203
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "FALL",
+      "fcrn_count": 58,
+      "fcrn_pct": 3.49,
+      "c5_count": 349,
+      "c5_pct": 2.98,
+      "ror": 1.179,
+      "ror_ci_low": 0.889,
+      "ror_ci_high": 1.564,
+      "prr": 1.173,
+      "chi2": 1.138,
+      "p_value": 0.2861385538876356
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "INFUSION RELATED REACTION",
+      "fcrn_count": 18,
+      "fcrn_pct": 1.08,
+      "c5_count": 71,
+      "c5_pct": 0.61,
+      "ror": 1.798,
+      "ror_ci_low": 1.069,
+      "ror_ci_high": 3.023,
+      "prr": 1.789,
+      "chi2": 4.334,
+      "p_value": 0.037356476496997595
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "INJECTION SITE PAIN",
+      "fcrn_count": 30,
+      "fcrn_pct": 1.81,
+      "c5_count": 75,
+      "c5_pct": 0.64,
+      "ror": 2.856,
+      "ror_ci_low": 1.865,
+      "ror_ci_high": 4.376,
+      "prr": 2.823,
+      "chi2": 23.947,
+      "p_value": 9.900571894296122e-07
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "DEATH",
+      "fcrn_count": 20,
+      "fcrn_pct": 1.2,
+      "c5_count": 396,
+      "c5_pct": 3.38,
+      "ror": 0.349,
+      "ror_ci_low": 0.222,
+      "ror_ci_high": 0.548,
+      "prr": 0.356,
+      "chi2": 22.118,
+      "p_value": 2.5644164924019367e-06
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "DRUG INEFFECTIVE",
+      "fcrn_count": 234,
+      "fcrn_pct": 14.09,
+      "c5_count": 940,
+      "c5_pct": 8.02,
+      "ror": 1.881,
+      "ror_ci_low": 1.613,
+      "ror_ci_high": 2.193,
+      "prr": 1.757,
+      "chi2": 66.198,
+      "p_value": 4.077291977322418e-16
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "MYASTHENIA GRAVIS CRISIS",
+      "fcrn_count": 126,
+      "fcrn_pct": 7.59,
+      "c5_count": 329,
+      "c5_pct": 2.81,
+      "ror": 2.843,
+      "ror_ci_low": 2.299,
+      "ror_ci_high": 3.514,
+      "prr": 2.703,
+      "chi2": 99.725,
+      "p_value": 1.7505491864622354e-23
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "OFF LABEL USE",
+      "fcrn_count": 117,
+      "fcrn_pct": 7.04,
+      "c5_count": 271,
+      "c5_pct": 2.31,
+      "ror": 3.202,
+      "ror_ci_low": 2.561,
+      "ror_ci_high": 4.003,
+      "prr": 3.047,
+      "chi2": 114.047,
+      "p_value": 1.272299429826378e-26
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "PYREXIA",
+      "fcrn_count": 81,
+      "fcrn_pct": 4.88,
+      "c5_count": 205,
+      "c5_pct": 1.75,
+      "ror": 2.88,
+      "ror_ci_low": 2.215,
+      "ror_ci_high": 3.745,
+      "prr": 2.788,
+      "chi2": 66.565,
+      "p_value": 3.3846125844173416e-16
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "MALAISE",
+      "fcrn_count": 75,
+      "fcrn_pct": 4.52,
+      "c5_count": 388,
+      "c5_pct": 3.31,
+      "ror": 1.381,
+      "ror_ci_low": 1.073,
+      "ror_ci_high": 1.779,
+      "prr": 1.364,
+      "chi2": 5.973,
+      "p_value": 0.014528856837374385
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "THERAPEUTIC RESPONSE SHORTENED",
+      "fcrn_count": 72,
+      "fcrn_pct": 4.33,
+      "c5_count": 295,
+      "c5_pct": 2.52,
+      "ror": 1.755,
+      "ror_ci_low": 1.349,
+      "ror_ci_high": 2.283,
+      "prr": 1.722,
+      "chi2": 17.356,
+      "p_value": 3.099691436575942e-05
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "HOSPITALISATION",
+      "fcrn_count": 71,
+      "fcrn_pct": 4.27,
+      "c5_count": 152,
+      "c5_pct": 1.3,
+      "ror": 3.399,
+      "ror_ci_low": 2.552,
+      "ror_ci_high": 4.527,
+      "prr": 3.296,
+      "chi2": 76.927,
+      "p_value": 1.773773818753188e-18
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "DYSPHAGIA",
+      "fcrn_count": 65,
+      "fcrn_pct": 3.91,
+      "c5_count": 386,
+      "c5_pct": 3.29,
+      "ror": 1.196,
+      "ror_ci_low": 0.915,
+      "ror_ci_high": 1.564,
+      "prr": 1.188,
+      "chi2": 1.534,
+      "p_value": 0.2154979306913855
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "MUSCULAR WEAKNESS",
+      "fcrn_count": 65,
+      "fcrn_pct": 3.91,
+      "c5_count": 714,
+      "c5_pct": 6.09,
+      "ror": 0.628,
+      "ror_ci_low": 0.484,
+      "ror_ci_high": 0.814,
+      "prr": 0.642,
+      "chi2": 12.193,
+      "p_value": 0.00047976312998937703
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "VOMITING",
+      "fcrn_count": 65,
+      "fcrn_pct": 3.91,
+      "c5_count": 150,
+      "c5_pct": 1.28,
+      "ror": 3.142,
+      "ror_ci_low": 2.338,
+      "ror_ci_high": 4.223,
+      "prr": 3.058,
+      "chi2": 62.184,
+      "p_value": 3.1286166972779358e-15
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "DIZZINESS",
+      "fcrn_count": 60,
+      "fcrn_pct": 3.61,
+      "c5_count": 278,
+      "c5_pct": 2.37,
+      "ror": 1.543,
+      "ror_ci_low": 1.161,
+      "ror_ci_high": 2.049,
+      "prr": 1.523,
+      "chi2": 8.6,
+      "p_value": 0.0033623670479273234
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "DIPLOPIA",
+      "fcrn_count": 56,
+      "fcrn_pct": 3.37,
+      "c5_count": 472,
+      "c5_pct": 4.03,
+      "ror": 0.832,
+      "ror_ci_low": 0.627,
+      "ror_ci_high": 1.102,
+      "prr": 0.837,
+      "chi2": 1.479,
+      "p_value": 0.2238594761623734
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "EYELID PTOSIS",
+      "fcrn_count": 42,
+      "fcrn_pct": 2.53,
+      "c5_count": 406,
+      "c5_pct": 3.46,
+      "ror": 0.723,
+      "ror_ci_low": 0.524,
+      "ror_ci_high": 0.998,
+      "prr": 0.73,
+      "chi2": 3.647,
+      "p_value": 0.056165789029973975
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "PAIN",
+      "fcrn_count": 43,
+      "fcrn_pct": 2.59,
+      "c5_count": 404,
+      "c5_pct": 3.45,
+      "ror": 0.745,
+      "ror_ci_low": 0.541,
+      "ror_ci_high": 1.024,
+      "prr": 0.751,
+      "chi2": 3.055,
+      "p_value": 0.08050096834342237
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "ARTHRALGIA",
+      "fcrn_count": 54,
+      "fcrn_pct": 3.25,
+      "c5_count": 359,
+      "c5_pct": 3.06,
+      "ror": 1.064,
+      "ror_ci_low": 0.795,
+      "ror_ci_high": 1.423,
+      "prr": 1.062,
+      "chi2": 0.115,
+      "p_value": 0.7340025882865129
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "BACK PAIN",
+      "fcrn_count": 32,
+      "fcrn_pct": 1.93,
+      "c5_count": 352,
+      "c5_pct": 3.0,
+      "ror": 0.635,
+      "ror_ci_low": 0.44,
+      "ror_ci_high": 0.915,
+      "prr": 0.642,
+      "chi2": 5.668,
+      "p_value": 0.01728040745593998
+    },
+    {
+      "category": "MedDRA PT",
+      "term": "GAIT DISTURBANCE",
+      "fcrn_count": 23,
+      "fcrn_pct": 1.38,
+      "c5_count": 320,
+      "c5_pct": 2.73,
+      "ror": 0.5,
+      "ror_ci_low": 0.327,
+      "ror_ci_high": 0.766,
+      "prr": 0.507,
+      "chi2": 10.01,
+      "p_value": 0.0015566474592805164
+    }
+  ]
+}
